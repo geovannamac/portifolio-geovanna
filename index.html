@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--Título da aba do navegador-->
+    <title>Portifólio | Geovanna Carrenho</title>
+
+    <!--Arquivo CSS-->
+    <link rel="stylesheet" href="style.css">
+
+    <!--Link do Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+    <!--Cabeçalho-->
+    <header>
+        
+        <nav>
+            <h1>Geovanna Carrenho</h1>
+
+            <ul>
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portifolio">Portifólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    
+    <main>
+
+        <!--Sobre mim-->
+        <section id="sobre">
+            
+            <h2>Sobre Mim</h2>
+
+            <div class="sobre-container">
+
+                 <img  class="foto-perfil" src="imagens/foto-geovanna.jpg" alt="Foto de Geovanna">
+
+                <div class="sobre-texto">
+
+                    <p> Olá! Meu nome é <b>Geovanna Carrenho Machado</b> e tenho 21 anos.
+                        Sou estudante do curso de Engenharia de Software e estou desenvolvendo este portifólio para a disciplina de Aplicação Web e Móveis.</p>
+
+                    <p> Tenho interesse na área de tecnologia, gosto de aprender novas ferramentas e desenvolver soluções utilizando programação.</p>
+
+                    <img class="redes-sociais" src="imagens/redes-sociais.svg" alt="Redes sociais">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!--Formação-->
+        <section id="formacao">
+
+            <h2>Formação</h2>
+
+            <div class="cards-formacao">
+
+                <div class="card">
+                    <h3>
+                        <img src="imagens/icone-chapeu.svg" alt="Formação" class="icone-card">
+                        Formação Acadêmica
+                    </h3>
+
+                    <p> • Bacharelado em Engenharia de Software <b> - Em andamento</b></p>
+                    <p> • Técnologa em Análise e Desenvolvimento de Software <b> - Concluído</b> </p>
+                </div>
+
+
+                <div class="card">
+                   <h3>
+                        <img src="imagens/icone-idiomas.svg" alt="Idiomas" class="icone-card">
+                        Idiomas
+                    </h3>
+
+                    <p> • Português - Nativo</p>
+                    <p> • Inglês - Intermediário</p>
+                </div>
+
+
+                <div class="card">
+                    <h3>
+                        <img src="imagens/icone-computador.svg" alt="Cursos" class="icone-card">
+                        Cursos
+                    </h3>
+
+                    <p> • HTML5</p>
+                    <p> • CSS3</p>
+                    <p> • JavaScript</p>
+                    <p> • Git e GitHub</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!--Portifólio-->
+        <section id="portifolio">
+             <h2>Portfólio</h2>
+
+                <div class="cards-portfolio">
+
+                    <div class="card">
+                        <h3>Projeto Acadêmico</h3>
+
+                        <p> Desenvolvimento deste portfólio utilizando HTML5, CSS3 e JavaScript.</p>
+
+                        <a href="#" class="botao">Ver Projeto</a>
+                    </div>
+
+                    <div class="card">
+                        <h3>Tecnologias Utilizadas</h3>
+
+                        <p>Projeto desenvolvido em HTML5, CSS3 e JavaScript puro, aplicando conceitos de estrutura, estilização e interatividade.</p>
+
+                        <a href="#" class="botao">Saiba Mais</a>
+                    </div>
+
+                    <div class="card">
+                        <h3>Em Desenvolvimento</h3>
+
+                        <p>Novos projetos serão adicionados conforme avanço nos estudos.</p>
+
+                        <a href="#" class="botao">Em breve</a>
+                    </div>
+                </div>
+        </section>
+
+
+        <!--Contato-->
+        <section id="contato">
+        <h2>Contato</h2>
+
+            <form id="formulario">
+
+                <label for="nome">Nome</label>
+                <input
+                    type="text"
+                    id="nome"
+                    placeholder="Digite seu nome"
+                    required>
+
+                <label for="email">E-mail</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Digite seu e-mail"
+                    required>
+
+                <label for="mensagem">Mensagem</label>
+
+                <textarea
+                    id="mensagem"
+                    rows="6"
+                    placeholder="Digite sua mensagem"
+                    required>
+                </textarea>
+
+                <button type="submit">
+                    Enviar
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!--Rodapé-->
+    <footer>
+        <p> © 2026 Geovanna Carrenho • Desenvolvido com HTML5, CSS3 e JavaScript </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
